@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Step</title>
+  <style>
+    h1 {
+      background-color: yellow;
+    }
+    .flexContainer{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      background-color: #f0f0f0
+    }
+
+    .flexItem{
+      background-color: #007bff;
+      color: white;
+      padding: 20px;
+      flex: 11200px;
+      text-align: center;
+      border-radius: 8px;
+    }
+
+    .GridContainer{
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      grid-gap: 10px;
+      background-color: white;
+    }
+
+    .GridItem{
+      background-color: lavender;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+      color: #000;
+
+      .AnimationExample{
+        width: 100px;
+        height: 100px;
+        background-color: aliceblue;
+        animation: moveBox 3s ease-in-out infinite;
+        
+      }
+
+      @keyframes moveBox {
+        0%{
+          transform:translateX(0);
+        }
+        50%{
+          transform:translateX(200px);
+        }
+        0%{
+          transform:translateX(0);
+        }
+
+        
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="MyStyle.css">
+</head>
+
+<body>
+  <!-- Following tags are the Heading Tag  -->
+  <h1 style="color:brown">Hello Duniya!</h1>
+  <h2 style="color:blueviolet">Hello Duniya!</h2>
+  <h3 style="color: #000;">Hello Duniya!</h3>
+  <h4 style="color:hotpink">Hello Duniya!</h4>
+  <h5 style="color:aquamarine">Hello Duniya!</h5>
+  <h6 style="color:orchid">Hello Duniya!</h6>
+
+  <!-- Following tag is Paragraph Tag -->
+  <p id="k">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, a magnam. Possimus nobis laborum, voluptas vero
+    repudiandae facere necessitatibus eos aspernatur exercitationem sit, nemo numquam fugiat quaerat? Nobis, delectus
+    officiis.</p>
+
+  <!-- Following Tags are able to set a hyper Links -->
+  <a href="https://Google.com" target="_blank">Google</a><br>
+  <a href="https://Instagram.com" target="_blank">Instagram</a><br>
+  <a href="https://Snapchat.com" target="_blank">Snapchat</a><br>
+  <a href="https://Thread.com" target="_blank">Thread</a><br>
+
+  <!-- Following tag is Bold -->
+  <b id="k">Heii Khushhh!</b><br>
+
+  <!-- Following tag is <span></span> used for Defining Section -->
+  <span class="kh">......Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat mollitia laborum unde
+    accusantium, soluta iure itaque exercitationem ipsam vero alias natus facilis. Maiores, inventore! Beatae minima
+    ipsum aut rerum adipisci.</span><br>
+
+  <!-- Followung tag is Iamge tag -->
+  <img src="image1.png" alt="image Not Found" height="300" width="300" style="z-index: 1;">
+  <h3 style="z-index: 2;">Hlw! My Name is Sweetiee!</h3></img><br>
+
+  <!-- Folloeing tag is Video tag -->
+  <video src="fluffyDog.mp4" height="300"></video><br>
+
+  <!-- Following tag is Audio Tag -->
+  <audio src="Kanha Re.mp3"></audio><br>
+
+  <!-- Following is the iframe tag -->
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/1-4qvmShjlg?si=QyHR6ixXE5P6HttU"
+    title="YouTube video player" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+  <!-- Following tag is UnOrdered List -->
+  <ul class="kh">
+    <!-- Following tag is List Tag -->
+    <li>Tea</li>
+    <li>Coffee</li>
+    <li>shake</li>
+  </ul>
+
+  <!-- Following tag is Ordered List -->
+  <ol class="kh">
+    <!-- Following tag is List Tag -->
+    <li>Kurkure</li>
+    <li>Lays</li>
+    <li>Maggie</li>
+  </ol>
+
+  <!-- Following tag is Table Tag -->
+  <table border="1" class="kh">
+    <tr>
+      <th>No</th>
+      <th>Name</th>
+      <th>City</th>
+      <th>Phone</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Jully</td>
+      <td>Surat</td>
+      <td>382672312</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Khushi</td>
+      <td>Ahmedabad</td>
+      <td>8573256727</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Om</td>
+      <td>Akala</td>
+      <td>3538368263</td>
+    </tr>
+  </table>
+
+  <!-- Following tag is Division tag -->
+  <div>
+    <h3>First Div</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro quasi laboriosam dolore eveniet corrupti sapiente
+      inventore obcaecati nisi, suscipit ex. Omnis cupiditate excepturi, quia illum architecto voluptatum quidem? Animi,
+      tempore delectus sunt debitis, tempora dolorem, non beatae libero quo ipsam quas. Architecto, accusamus nesciunt
+      reiciendis iste sapiente impedit temporibus rerum suscipit ex laborum odit soluta error non, eius, quidem minima!
+      Vero architecto illum ab dolore debitis itaque repellat quis at libero repellendus reiciendis perspiciatis,
+      consectetur ullam commodi id, quos deleniti.</p>
+  </div>
+
+  <div style="background-color: lavender;">
+    <h5>Second Div</h5>
+    <ul>
+      <li>ABC</li>
+      <li>BCA</li>
+      <li>CAB</li>
+    </ul>
+  </div>
+
+  <!-- Following taf is Form Tag -->
+  <form>
+    <h1>Registration here</h1>
+
+    <label>Name </label>
+    <input type="text" name="fistname" id="name"><br><br>
+
+    <label>UserName</label>
+    <input type="text" name="lastname" id="UserName"><br><br>
+
+    <label>Password</label>
+    <input type="password" name="password" id="Password"><br><br>
+
+    <label>Contact No</label>
+    <input type="number" name="ContactNo" id="ContactNo"><br><br>
+
+    <label>E-Mail</label>
+    <input type="email" name="email " id="emal"><br><br>
+
+    <label>Gender</label>
+    <input type="radio" name="Gender" id="Gender" value="male">Male
+    <input type="radio" name="Gender" id="Gender" value="female">Female<br><br>
+
+    <label>DOB</label>
+    <input type="Date" name="dob" id="dob"><br><br>
+
+    <label>Hobby</label><br><br>
+
+    <input type="checkbox" name="cricket" id="cricket" value="Cricket">
+    <label>Cricket</label><br><br>
+
+    <input type="checkbox" name="Hockey" id="Hockey" value="Hockey">
+    <label>Hockey</label><br><br>
+
+    <input type="checkbox" name="Football" id="Football" value="Football">
+    <label>Football</label><br><br>
+
+    <input type="submit" text="submit"><br> <br>
+
+    <!-- Following are the Entities and Special Characters -->
+    &amp;<br>
+    &copy;<br>
+    &dollar;<br>
+    &lt;<br>
+    &gt;<br>
+    &plusmn;<br>
+    &quot;<br>
+    &euro;<br>
+
+    <!-- Following tag is header tag -->
+    <header>
+      <h1>
+        This is a header of the Page.
+      </h1>
+    </header>
+
+    <!-- Following Tag is used for Navigation -->
+    <nav>
+      <ul>
+        <li>Jully</li>
+        <li>Khushi</li>
+        <li>Om</li>
+      </ul>
+    </nav>
+
+    <!-- Main Tag Contains the Main Content of the Page -->
+    <main>
+      <h4>Lorem ipsum generator that helps to create dummy Text for all layout you need.</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab odit dicta possimus accusantium aliquam dolorem
+        ducimus magnam molestias perferendis nulla recusandae repudiandae quo, error rem adipisci porro, laudantium,
+        asperiores omnis.</p>
+    </main>
+
+    <!-- Following tag is article tag -->
+    <article>
+      <h1>About Us</h1>
+      <p>i'm a web developer. Web Developent is the process of creating, building and maintaining websites and web
+        Applications. </p>
+    </article>
+
+    <!-- aside tag -->
+    <aside>
+      <h1>Aside Tag</h1>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JS</li>
+      </ul>
+    </aside><br>
+
+    <!-- following tag is footer tag -->
+    <footer>
+      <p>&copy;2025 My Websites. All rights reserved. Sign ________________________</p>
+    </footer>
+<div>
+  <img src="image1.png" class="img3" alt="Image 1">
+    <img src="image2.png" class="img2" alt="Image 2">
+    <img src="image3.png" class="img3" alt="Image 3">
+</div><br>
+
+<div class="flexContainer" style="width: auto;">
+  <div class="flexItem">Item 1</div>
+  <div class="flexItem">Item 2</div>
+  <div class="flexItem">Item 2</div>
+  <div class="flexItem">Item 4</div>
+</div><br>
+
+<div class="GridContainer" style="width: auto;">
+  <div class="GridItem">Item 1</div>
+  <div class="GridItem">Item 2</div>
+  <div class="GridItem">Item 3</div>
+  <div class="GridItem">Item 4</div>
+  <div class="GridItem">Item 5</div>
+  <div class="GridItem">Item 6</div>
+  <div class="GridItem">Item 7</div>
+</div><br>
+
+<div class="AnimationExample">
+  <h1>Hello Duniya!</h1>
+</div><br>
+
+<div class="boxShadowEx">Box Shadow</div><br>
+<div class="innerShadowEx">Inner Shadow</div>
+<br>
+<h6 class="TextShadowEx">Khushi</h6>
+
+<h6 class="glowTextEx">Glow Text</h6>
+
+</body>
+
+</html>
