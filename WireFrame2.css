@@ -1,0 +1,164 @@
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.nav-item{
+    border: 2px solid black;
+    height: 150px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.nav-item1{
+    margin-left: 1050px;
+}
+.nav1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nav2{
+    display: flex;
+    flex-direction: row;
+    justify-content:right;
+    align-items: center;
+}
+    
+
+.pro{
+    border: 2px solid black;
+    align-items: center;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+
+.Search{
+    border: 2px solid black;
+    border-radius: 30px;
+    width: 80px; 
+    margin-left: 3px;
+    align-items: center;
+    text-align: center;
+}
+
+.cont{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    gap: 50px;
+    margin-left: 50px;
+}
+
+/* .ritu{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}*/
+
+.align{
+    margin-left: 150px;
+    color: black;
+   
+}
+
+.nav3{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.nav4{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.border{
+    border: 1px solid black;
+    align-items: center;
+}
+.nav-item3{
+    border: 2px solid black;
+    height: 470px;
+    width: 1230px;
+    margin-top: 5px;
+    margin-left: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav5{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+}
+
+.nav-item5{
+    border: 2px solid black;
+    margin-top: 5px;
+    text-align: center;
+    width: 1200px;
+
+}
+
+.nav-item6{
+    border: 2px solid black;
+    margin-top: 5px;
+    margin-left: 5px;
+    width: 435px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav6{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    
+}
+
+.square{
+    border: 2px solid black;
+    margin-top: 5px;
+    height: 200px;
+    width: 596px;
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+}
+
+.pad{
+    border: 2px solid black;
+    height: 150px;
+    width: 200px;
+    margin-top: 5px;
+    margin-left: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kh{
+    border: 2px solid black;
+    border-radius: 10px;
+    height: 20px;
+    width: 100px;
+    text-align: center;
+}
+
+.padding{
+     padding-left: 7px;
+}
